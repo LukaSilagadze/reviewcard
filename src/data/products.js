@@ -5,44 +5,30 @@
  *            description in `copy[lang].productNames` / `productDescriptions`.
  * `mark`     glyph shown on the fallback mock-up when there is no photo.
  * `caption`  small line under the mark on the fallback mock-up.
- * `pricing`  volume tiers in GEL, cheapest per unit at higher quantity.
- *            `qty` is a display label (no unit word — kept language-neutral
- *            so it doesn't need a translation entry). A product with no
- *            `pricing` falls back to the "price coming soon" copy.
+ * `price`    fixed price in GEL.
  */
 export const products = [
   {
     id: "stand",
+    soldOut: true,
     image: "/assets/gw_stand.webp",
     mark: "G",
     caption: "★★★★★",
-    pricing: [
-      { qty: "1", price: 48 },
-      { qty: "2–9", price: 42 },
-      { qty: "10+", price: 38 },
-    ],
+    price: 48,
   },
   {
     id: "card",
     image: "/assets/gw_card.webp",
     mark: "G",
     caption: "★★★★★",
-    pricing: [
-      { qty: "1", price: 36 },
-      { qty: "2–9", price: 30 },
-      { qty: "10+", price: 28 },
-    ],
+    price: 36,
   },
   {
     id: "sticker",
     image: "/assets/sticker.webp",
     mark: "G",
     caption: "★★★★★",
-    pricing: [
-      { qty: "1", price: 32 },
-      { qty: "2–9", price: 28 },
-      { qty: "10+", price: 24 },
-    ],
+    price: 32,
   },
   {
     id: "instagram",
@@ -50,21 +36,13 @@ export const products = [
     mark: "◎",
     caption: "Follow us",
     // Same physical product as `card`, just programmed for a different link.
-    pricing: [
-      { qty: "1", price: 36 },
-      { qty: "2–9", price: 30 },
-      { qty: "10+", price: 28 },
-    ],
+    price: 36,
   },
   {
     id: "facebook",
     image: "/assets/fb_card.webp",
     mark: "f",
     caption: "Follow us",
-    pricing: [
-      { qty: "1", price: 36 },
-      { qty: "2–9", price: 30 },
-      { qty: "10+", price: 28 },
-    ],
+    price: 36,
   },
 ];

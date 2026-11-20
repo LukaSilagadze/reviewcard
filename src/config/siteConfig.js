@@ -27,11 +27,13 @@ export const contact = {
 };
 
 export const partners = [
+  ["luxink", "Lux Ink Tattoo Lounge"],
+  ["logo-png", "Needshop"],
+  ["dedaena", "Dedaena"],
   ["carpology-logo", "Carpology Shop"],
   ["f1shopgeorgia", "F1 Shop Georgia"],
   ["pizzamedici", "Pizza Medici"],  
-  ["logo-png", "Needshop"],
-  ["luxink", "Lux Ink Tattoo Lounge"],
+  ["riaria", "Riaria"],
   ["astralfitness", "Astral Fitness"],
   ["atonelze", "Atonelze Bar"],
   ["burgerking", "Burger King"],

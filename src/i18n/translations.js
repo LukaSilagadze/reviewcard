@@ -16,12 +16,12 @@ export const languageNames = {
 
 export const copy = {
   ka: {
+    soldOut: "არ არის მარაგში",
     documentTitle: "შეფასების ბარათი და გუგლის შეფასების დასადგამი | ReviewCard",
 
     nav: {
       home: "მთავარი",
       products: "ბარათები",
-      prices: "ფასები",
       how: "როგორ მუშაობს",
       delivery: "მიწოდება",
       partners: "პარტნიორები",
@@ -48,11 +48,11 @@ export const copy = {
     productsSub:
       "ყველა პროდუქტი ინდივიდუალურად პროგრამირდება შენი ბიზნესისთვის.",
     productNames: {
-      card: "Google-ის ოთხკუთხა მისაკრობი რევიუქარდი",
-      stand: "Google-ის დასადგამი რევიუქარდი",
-      sticker: "Google-ის მრგვალი მისაკრობი რევიუქარდი",
-      instagram: "Instagram მისაკრობი რევიუქარდი",
-      facebook: "Facebook მისაკრობი რევიუქარდი",
+      card: "Google-ის ოთხკუთხა მისაკრობი",
+      stand: "Google-ის დასადგამი",
+      sticker: "Google-ის მრგვალი მისაკრობი",
+      instagram: "Instagram მისაკრობი",
+      facebook: "Facebook მისაკრობი",
     },
     productDescriptions: {
       card: "NFC შეფასების ბარათი, რომელიც ხსნის ბიზნესის Google შეფასების გვერდს.",
@@ -61,13 +61,6 @@ export const copy = {
       instagram: "ერთი შეხებით ხსნის ბიზნესის Instagram გვერდს.",
       facebook: "ერთი შეხებით ხსნის ბიზნესის Facebook გვერდს.",
     },
-
-    pricesTitle: "ფასები",
-    pricesSub: "რაც მეტს შეუკვეთავ, მით უფრო იაფია თითოეული ცალი.",
-    pricesProduct: "პროდუქტი",
-    pricesUnit: "ცალი",
-    pricesEach: "თითო",
-    pricesNote: "ფასები მითითებულია ერთ ცალზე, ლარში (₾).",
 
     delivery: "მიწოდება მთელ საქართველოში",
     deliveryText:
@@ -140,12 +133,12 @@ export const copy = {
   },
 
   en: {
+    soldOut: "SOLD OUT",
     documentTitle: "Review Card & Google Review Stand | ReviewCard",
 
     nav: {
       home: "Home",
       products: "Cards",
-      prices: "Prices",
       how: "How it works",
       delivery: "Delivery",
       partners: "Partners",
@@ -171,9 +164,9 @@ export const copy = {
     products: "Choose your Google Review card",
     productsSub: "Every product is individually programmed for your business.",
     productNames: {
-      card: "Google review card (adhesive)",
-      stand: "Google Review Stand",
-      sticker: "Google Review Sticker (adhesive)",
+      card: "Google Plate (adhesive)",
+      stand: "Google Stand",
+      sticker: "Google Sticker (adhesive)",
       instagram: "Instagram Follow Us Card (adhesive)",
       facebook: "Facebook Follow Us Card (adhesive)",
     },
@@ -184,13 +177,6 @@ export const copy = {
       instagram: "Opens the business's Instagram page with one tap.",
       facebook: "Opens the business's Facebook page with one tap.",
     },
-
-    pricesTitle: "Prices",
-    pricesSub: "The more you order, the cheaper each unit is.",
-    pricesProduct: "Product",
-    pricesUnit: "pcs",
-    pricesEach: "each",
-    pricesNote: "Prices shown per unit, in Georgian Lari (₾).",
 
     delivery: "Delivery across all of Georgia",
     deliveryText:

@@ -42,10 +42,14 @@ export function Products({ t }) {
                 ) : (
                   <CatalogMockup product={product} />
                 )}
+                {product.soldOut && (
+                  <span className="sold-out-badge sold-out-badge--image">{t.soldOut}</span>
+                )}
               </div>
 
               <div className="p-body">
                 <h3>{t.productNames[product.id]}</h3>
+                <div className="p-price">{product.price} ₾</div>
                 <p>{t.productDescriptions[product.id]}</p>
               </div>
             </article>
