@@ -22,7 +22,6 @@ export function Products({ t }) {
       <div className="container">
         <div className="section-head">
           <h2>{t.products}</h2>
-          <p>{t.productsSub}</p>
         </div>
 
         <div className="product-grid">
@@ -50,7 +49,6 @@ export function Products({ t }) {
               <div className="p-body">
                 <h3>{t.productNames[product.id]}</h3>
                 <div className="p-price">{product.price} ₾</div>
-                <p>{t.productDescriptions[product.id]}</p>
               </div>
             </article>
           ))}

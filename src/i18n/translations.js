@@ -23,6 +23,7 @@ export const copy = {
       home: "მთავარი",
       products: "ბარათები",
       how: "როგორ მუშაობს",
+      "how-to-order": "როგორ შევუკვეთო",
       delivery: "მიწოდება",
       partners: "პარტნიორები",
       faq: "ხშირი კითხვები",
@@ -43,6 +44,32 @@ export const copy = {
       ["ავტომატურად იხსნება თქვენი ბიზნესის შეფასების გვერდი"],
       ["კლიენტი მარტივად ტოვებს შეფასებას"],
     ],
+
+    howToOrder: {
+      title: "როგორ შევუკვეთო",
+      steps: [
+        {
+          title: "გამოგვიგზავნეთ ბმული",
+          detail: "გამოგვიგზავნეთ Instagram-ის, Facebook-ის ან Google Maps-ის ბმული, რომელიც გსურთ თქვენს ბარათს დაუკავშიროთ.",
+        },
+        {
+          title: "მოგვაწოდეთ თქვენი მონაცემები",
+          items: [
+            "სახელი და გვარი ან კომპანიის დასახელება",
+            "პირადი ნომერი ან კომპანიის საიდენტიფიკაციო ნომერი",
+            "ტელეფონის ნომერი",
+            "მიწოდების მისამართი",
+          ],
+        },
+        {
+          title: "აირჩიეთ გადახდის მეთოდი",
+          detail: "გადაიხადეთ წინასწარ საბანკო გადარიცხვით ან კურიერთან, ამანათის მიღებისას.",
+        },
+      ],
+      deliveryLabel: "სულ ესაა!",
+      deliveryMessage: "თქვენს შეკვეთას 1-3 დღეში მიიღებთ.",
+      messageToOrder: "შესაკვეთად მოგვწერეთ",
+    },
 
     products: "შეარჩიე შენი Google Review ბარათი",
     productsSub:
@@ -140,6 +167,7 @@ export const copy = {
       home: "Home",
       products: "Cards",
       how: "How it works",
+      "how-to-order": "How to order",
       delivery: "Delivery",
       partners: "Partners",
       faq: "FAQ",
@@ -160,6 +188,32 @@ export const copy = {
       ["The right page opens"],
       ["The customer leaves a review"],
     ],
+
+    howToOrder: {
+      title: "How to order",
+      steps: [
+        {
+          title: "Send your link",
+          detail: "Send us the Instagram, Facebook, or Google Maps link you want connected to your card.",
+        },
+        {
+          title: "Share your details",
+          items: [
+            "Name or company name",
+            "Personal or company ID number",
+            "Phone number",
+            "Delivery address",
+          ],
+        },
+        {
+          title: "Choose how to pay",
+          detail: "Pay in advance by bank transfer, or pay the courier when your package arrives.",
+        },
+      ],
+      deliveryLabel: "That's it!",
+      deliveryMessage: "We'll deliver your order in 1–3 days.",
+      messageToOrder: "Message us to order",
+    },
 
     products: "Choose your Google Review card",
     productsSub: "Every product is individually programmed for your business.",

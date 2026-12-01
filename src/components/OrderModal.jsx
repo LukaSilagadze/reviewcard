@@ -31,9 +31,7 @@ export function OrderModal({ t, onClose }) {
           ×
         </button>
 
-        <img src="/assets/icon.webp" alt="" width="65" height="65" />
         <h2 id="order-modal-title">{t.where}</h2>
-        <p>{t.whereText}</p>
 
         {orderChannels.map((channel) => (
           <a
@@ -44,7 +42,6 @@ export function OrderModal({ t, onClose }) {
           >
             <SocialIcon social={channel} size={22} />
             {channel.label}
-            <b aria-hidden="true">↗</b>
           </a>
         ))}
       </div>

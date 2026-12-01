@@ -5,6 +5,7 @@ import { SiteHeader } from "./components/SiteHeader";
 import { Hero } from "./components/Hero";
 import { CustomerCarousel } from "./components/CustomerCarousel";
 import { HowItWorks } from "./components/HowItWorks";
+import { HowToOrder } from "./components/HowToOrder";
 import { Products } from "./components/Products";
 import { Delivery } from "./components/Delivery";
 import { Partners } from "./components/Partners";
@@ -37,6 +38,7 @@ export default function App() {
         <CustomerCarousel t={t} />
         <HowItWorks t={t} />
         <Products t={t} />
+        <HowToOrder t={t} />
         <Delivery t={t} />
         <Faq t={t} onOrder={openOrder} />
         <OrderCta t={t} onOrder={openOrder} />

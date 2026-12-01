@@ -65,7 +65,6 @@ export function Hero({ t, onOrder }) {
 
       <div className="container hero-center">
         <h1>{t.hero}</h1>
-        <p>{t.intro}</p>
         <div className="actions">
           <button className="btn" onClick={onOrder}>
             {t.primary}
