@@ -60,7 +60,10 @@ export const customerGallery = [
   "tamashobanadesk.webp",
   "tamshobana.webp",
   "undergroundarena.webp",
-  "fishingshop.webp"
+  "fishingshop.webp",
+  "ice-cream-counter.webp",
+  "social-stands-counter.webp",
+  "hotel-reception.webp"
 ].map((name) => `/assets/customer-gallery/${name}`);
 
 /** Hero background carousel — desktop/tablet only, see Hero.jsx. */

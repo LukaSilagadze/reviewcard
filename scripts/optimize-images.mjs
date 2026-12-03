@@ -86,6 +86,9 @@ const jobs = [
     "tamashobanadesk",
     "tamshobana",
     "undergroundarena",
+    "ice-cream-counter",
+    "social-stands-counter",
+    "hotel-reception",
   ].map((name) => ({
     in: `customer-gallery/${name}.${name === "meama" ? "jpeg" : "jpg"}`,
     out: `customer-gallery/${name}.webp`,
